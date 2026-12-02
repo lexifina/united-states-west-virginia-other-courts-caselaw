@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of West Virginia
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of West Virginia, United States, which global-law reads at `united-states/west-virginia-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of West Virginia, United States, which global-law reads at `united-states/west-virginia/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of West Virginia in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 5,203 decisions from 1941-10-24 to the end of the source (Ct. Cl.).
